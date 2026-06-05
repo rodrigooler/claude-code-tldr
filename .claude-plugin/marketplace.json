@@ -1,0 +1,25 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "claude-code-tldr",
+  "description": "TL;DR mode for Claude Code — toggle ultra-short (under 5 line) replies on and off.",
+  "owner": {
+    "name": "rodrigooler"
+  },
+  "plugins": [
+    {
+      "name": "tldr",
+      "source": "./",
+      "description": "Persistent ultra-short mode. Every reply stays under 5 lines until you turn it off.",
+      "version": "1.0.0",
+      "author": {
+        "name": "rodrigooler",
+        "url": "https://github.com/rodrigooler"
+      },
+      "homepage": "https://github.com/rodrigooler/claude-code-tldr",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": ["tldr", "concise", "brevity", "productivity"],
+      "tags": ["tldr", "concise", "productivity", "output-style"]
+    }
+  ]
+}

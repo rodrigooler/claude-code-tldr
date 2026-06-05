@@ -1,0 +1,13 @@
+{
+  "name": "tldr",
+  "version": "1.0.0",
+  "description": "Persistent ultra-short mode for Claude Code. Toggle it on and every reply stays under 5 lines until you turn it off.",
+  "author": {
+    "name": "rodrigooler",
+    "url": "https://github.com/rodrigooler"
+  },
+  "homepage": "https://github.com/rodrigooler/claude-code-tldr",
+  "repository": "https://github.com/rodrigooler/claude-code-tldr",
+  "license": "MIT",
+  "keywords": ["tldr", "concise", "brevity", "productivity", "claude-code", "skill"]
+}
